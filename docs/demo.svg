@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 664" width="1000" height="664" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>batch-comments: comment on passages of a reply, then send them all in one message (illustration)</title>
+  <rect x="0.5" y="0.5" width="999" height="663" rx="14" fill="#F7F7F4" stroke="#DDDDD8"/>
+
+  <!-- 1. The reply being read, a passage selected -->
+  <g font-size="16" fill="#1F2328">
+    <text x="48" y="64">Here is the migration plan:</text>
+    <text x="48" y="100">1. Freeze writes on the old table for about ten minutes.</text>
+    <rect x="44" y="116" width="412" height="28" rx="3" fill="#B9D7FF"/>
+    <text x="48" y="136" textLength="404" lengthAdjust="spacingAndGlyphs">2. Copy the rows in batches and verify each checksum.</text>
+    <text x="48" y="172">3. Switch reads over, then drop the old table.</text>
+  </g>
+
+  <!-- The app's right-click menu: its own rows left blank, the mod's row last -->
+  <rect x="343" y="145" width="270" height="206" rx="12" fill="#000000" opacity="0.07"/>
+  <rect x="340" y="140" width="270" height="206" rx="12" fill="#FFFFFF" stroke="#D2D2CC"/>
+  <g fill="#E4E4DF">
+    <rect x="358" y="160" width="96" height="10" rx="5"/>
+    <rect x="358" y="186" width="168" height="10" rx="5"/>
+    <rect x="358" y="228" width="150" height="10" rx="5"/>
+    <rect x="358" y="254" width="88" height="10" rx="5"/>
+  </g>
+  <line x1="356" y1="212" x2="594" y2="212" stroke="#E6E6E1"/>
+  <line x1="356" y1="278" x2="594" y2="278" stroke="#E6E6E1"/>
+  <rect x="346" y="284" width="258" height="56" rx="8" fill="#FFF1CC"/>
+  <text x="358" y="308" font-size="15" font-weight="600" fill="#1F2328">Comment on this</text>
+  <text x="358" y="328" font-size="12" fill="#6B6F76">Kept until you send them all</text>
+  <!-- The pointer, on the selection where the right-click was made -->
+  <path d="M322 122 L322 146 L328.5 140.5 L333 150.5 L337 148.7 L332.6 138.8 L340.5 138.3 Z" fill="#1F2328" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round"/>
+
+  <!-- 2. The comment field, in the band above the prompt -->
+  <text x="34" y="386" font-size="12" fill="#8A8D93">Then, above the prompt:</text>
+  <rect x="32" y="396" width="608" height="88" rx="10" fill="#EAEAE5"/>
+  <text x="46" y="421" font-size="14" fill="#4B4F56">Commenting on “2. Copy the rows in batches and verify each checksum.”</text>
+  <rect x="45" y="435" width="330" height="36" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="58" y="458" font-size="14" fill="#1F2328" textLength="150" lengthAdjust="spacingAndGlyphs">How large is a batch?</text>
+  <line x1="211" y1="444" x2="211" y2="463" stroke="#1F2328" stroke-width="1.5"/>
+  <rect x="385" y="437" width="60" height="32" rx="8" fill="#DCDCD6"/>
+  <text x="415" y="458" font-size="14" fill="#1F2328" text-anchor="middle">save</text>
+  <rect x="453" y="437" width="72" height="32" rx="8" fill="#DCDCD6"/>
+  <text x="489" y="458" font-size="14" fill="#1F2328" text-anchor="middle">Cancel</text>
+
+  <!-- 3. The comments waiting, and the prompt -->
+  <text x="34" y="512" font-size="12" fill="#8A8D93">After a few comments:</text>
+  <rect x="32" y="522" width="608" height="48" rx="10" fill="#EAEAE5"/>
+  <rect x="42" y="530" width="176" height="32" rx="8" fill="#DCDCD6"/>
+  <text x="130" y="551" font-size="14" fill="#1F2328" text-anchor="middle">Comment on selection</text>
+  <text x="232" y="551" font-size="14" fill="#4B4F56">· 2 comments waiting</text>
+  <rect x="392" y="530" width="56" height="32" rx="8" fill="#DCDCD6"/>
+  <text x="420" y="551" font-size="14" fill="#1F2328" text-anchor="middle">List</text>
+  <rect x="456" y="530" width="86" height="32" rx="8" fill="#DCDCD6"/>
+  <text x="499" y="551" font-size="14" fill="#1F2328" text-anchor="middle">Send all</text>
+  <rect x="32" y="580" width="608" height="58" rx="14" fill="#FFFFFF" stroke="#D2D2CC"/>
+  <text x="52" y="616" font-size="22" fill="#4B4F56">+</text>
+  <text x="84" y="615" font-size="16" fill="#1F2328">Also keep the downtime under five minutes</text>
+  <circle cx="606" cy="609" r="15" fill="#1F2328"/>
+  <path d="M606 617 V602 M599.5 608 L606 601.5 L612.5 608" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Markers on the scene -->
+  <g font-size="13" font-weight="700" fill="#1E2A4A" text-anchor="middle">
+    <circle cx="628" cy="312" r="12" fill="#FFC857"/><text x="628" y="316.5">1</text>
+    <circle cx="612" cy="453" r="12" fill="#FFC857"/><text x="612" y="457.5">2</text>
+    <circle cx="570" cy="609" r="12" fill="#FFC857"/><text x="570" y="613.5">3</text>
+  </g>
+
+  <!-- The three steps, evenly spaced -->
+  <line x1="664" y1="40" x2="664" y2="624" stroke="#E1E1DC"/>
+  <g>
+    <circle cx="702" cy="152" r="14" fill="#FFC857"/>
+    <text x="702" y="157" font-size="14" font-weight="700" fill="#1E2A4A" text-anchor="middle">1</text>
+    <text x="728" y="150" font-size="16" font-weight="600" fill="#1F2328">Select a passage</text>
+    <text x="728" y="174" font-size="13" fill="#5A5E66">Right-click it → Comment on this,</text>
+    <text x="728" y="192" font-size="13" fill="#5A5E66">or press Comment on selection.</text>
+    <circle cx="702" cy="332" r="14" fill="#FFC857"/>
+    <text x="702" y="337" font-size="14" font-weight="700" fill="#1E2A4A" text-anchor="middle">2</text>
+    <text x="728" y="330" font-size="16" font-weight="600" fill="#1F2328">Write your note</text>
+    <text x="728" y="354" font-size="13" fill="#5A5E66">Enter keeps it. Nothing is sent</text>
+    <text x="728" y="372" font-size="13" fill="#5A5E66">yet, so carry on reading.</text>
+    <circle cx="702" cy="512" r="14" fill="#FFC857"/>
+    <text x="702" y="517" font-size="14" font-weight="700" fill="#1E2A4A" text-anchor="middle">3</text>
+    <text x="728" y="510" font-size="16" font-weight="600" fill="#1F2328">Send once</text>
+    <text x="728" y="534" font-size="13" fill="#5A5E66">Your next message carries every</text>
+    <text x="728" y="552" font-size="13" fill="#5A5E66">comment, in a single turn.</text>
+  </g>
+  <text x="968" y="648" font-size="11" fill="#9A9DA3" text-anchor="end">Illustration of the Code tab in the Claude desktop app</text>
+</svg>

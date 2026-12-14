@@ -5,6 +5,8 @@
 Claude 데스크톱 앱의 Code 탭에서, 답변의 문장마다 댓글을 달아 두었다가 한 번에 보내는 mod입니다.
 A mod for the Code tab of the Claude desktop app: leave a comment on any passage of a reply as you read, then send every comment in one message.
 
+<img src="docs/demo.svg" alt="Select a passage, right-click, Comment on this; write your note above the prompt; your next message carries every comment" width="830">
+
 ## 설치 / Install
 
 **Claude 데스크톱 앱 (Desktop app)**
