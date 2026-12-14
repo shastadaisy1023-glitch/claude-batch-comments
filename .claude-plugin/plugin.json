@@ -1,0 +1,30 @@
+{
+  "name": "batch-comments",
+  "version": "0.1.0",
+  "description": "Comment on any passage of a Claude reply as you read, then send every comment in one message.",
+  "author": {
+    "name": "shastadaisy1023-glitch"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/shastadaisy1023-glitch/claude-batch-comments",
+  "keywords": [
+    "comments",
+    "annotation",
+    "review",
+    "feedback",
+    "desktop"
+  ],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "language": {
+      "type": "string",
+      "title": "Language",
+      "description": "Language of the menu, the comment field and the message that carries your comments.",
+      "options": [
+        "ko",
+        "en"
+      ],
+      "default": "ko"
+    }
+  }
+}

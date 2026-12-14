@@ -1,0 +1,16 @@
+{
+  "name": "claude-batch-comments",
+  "owner": {
+    "name": "shastadaisy1023-glitch"
+  },
+  "metadata": {
+    "description": "Batch comments for Claude replies: comment on passages as you read, send them all at once."
+  },
+  "plugins": [
+    {
+      "name": "batch-comments",
+      "source": "./",
+      "description": "Comment on any passage of a Claude reply as you read, then send every comment in one message."
+    }
+  ]
+}
