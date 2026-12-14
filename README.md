@@ -1,5 +1,7 @@
 # batch-comments
 
+<img src=".claude-plugin/icon.png" alt="batch-comments icon" width="96">
+
 Claude 데스크톱 앱의 Code 탭에서, 답변의 문장마다 댓글을 달아 두었다가 한 번에 보내는 mod입니다.
 A mod for the Code tab of the Claude desktop app: leave a comment on any passage of a reply as you read, then send every comment in one message.
 
